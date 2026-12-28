@@ -1,24 +1,23 @@
 {
-  "lastRefreshedAt": "2026-03-29T09:51:49.668Z",
-  "totalArticles": 942,
+  "lastRefreshedAt": "2026-12-28T10:47:54.095Z",
+  "totalArticles": 563,
   "sourceBreakdown": {
-    "github": 26,
-    "reddit": 309,
-    "hackernews": 118,
-    "newsletter": 180,
-    "leetcode": 61,
-    "devto": 176,
-    "medium": 45,
-    "youtube": 27
+    "github": 27,
+    "hackernews": 117,
+    "leetcode": 106,
+    "devto": 52,
+    "newsletter": 194,
+    "medium": 33,
+    "youtube": 34
   },
   "categoryBreakdown": {
-    "general": 153,
-    "dsa": 86,
-    "compensation": 146,
-    "career": 299,
-    "ai-ml": 71,
-    "interview-experience": 43,
-    "system-design": 138,
-    "behavioral": 6
+    "dsa": 61,
+    "career": 201,
+    "general": 76,
+    "compensation": 98,
+    "ai-ml": 43,
+    "system-design": 31,
+    "behavioral": 1,
+    "interview-experience": 52
   }
 }
